@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11T19:28:08+08:00",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T04:39:31+08:00",
   "campuses": {
     "jd": {
       "closed": false,
-      "hours": "08:00–22:30",
+      "hours": "09:00–17:00",
       "note": null,
       "events": [
-        "08:00-22:30"
+        "09:00-17:00"
       ],
       "fetch_error": false,
       "name": "交大校區",
@@ -15,10 +15,10 @@
     },
     "ym": {
       "closed": false,
-      "hours": "08:00–22:30",
+      "hours": "09:00–17:00",
       "note": null,
       "events": [
-        "08:00-22:30"
+        "09:00-17:00"
       ],
       "fetch_error": false,
       "name": "陽明校區",
