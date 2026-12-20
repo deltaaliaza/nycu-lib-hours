@@ -1,15 +1,13 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T23:29:18+08:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T03:53:20+08:00",
   "campuses": {
     "jd": {
       "closed": false,
       "hours": "08:00–22:30",
-      "note": "應學期考試延長開館、Extended Opening Hours for Final Exams",
+      "note": null,
       "events": [
-        "08:00-22:30",
-        "應學期考試延長開館",
-        "Extended Opening Hours for Final Exams"
+        "08:00-22:30"
       ],
       "fetch_error": false,
       "name": "交大校區",
@@ -18,11 +16,9 @@
     "ym": {
       "closed": false,
       "hours": "08:00–22:30",
-      "note": "Extended opening hours for final exams、應學期考延長開館",
+      "note": null,
       "events": [
-        "08:00-22:30",
-        "Extended opening hours for final exams",
-        "應學期考延長開館"
+        "08:00-22:30"
       ],
       "fetch_error": false,
       "name": "陽明校區",
