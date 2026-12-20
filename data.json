@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T03:40:10+08:00",
+  "updated_at": "2026-12-20T08:38:48+08:00",
   "campuses": {
     "jd": {
       "closed": false,
@@ -18,11 +18,11 @@
     "ym": {
       "closed": false,
       "hours": "08:00–22:30",
-      "note": "Extended opening hours for final exams、應學期考延長開館",
+      "note": "應學期考延長開館、Extended opening hours for final exams",
       "events": [
         "08:00-22:30",
-        "Extended opening hours for final exams",
-        "應學期考延長開館"
+        "應學期考延長開館",
+        "Extended opening hours for final exams"
       ],
       "fetch_error": false,
       "name": "陽明校區",
