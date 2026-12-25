@@ -1,14 +1,14 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T10:18:42+08:00",
+  "updated_at": "2026-12-25T19:25:35+08:00",
   "campuses": {
     "jd": {
       "closed": true,
       "hours": null,
-      "note": "Closed for Constitution Day",
+      "note": "行憲紀念日休館",
       "events": [
-        "Closed for Constitution Day",
-        "行憲紀念日休館"
+        "行憲紀念日休館",
+        "Closed for Constitution Day"
       ],
       "fetch_error": false,
       "name": "交大校區",
@@ -17,10 +17,10 @@
     "ym": {
       "closed": true,
       "hours": null,
-      "note": "Closed for Constitution Day",
+      "note": "行憲紀念日休館",
       "events": [
-        "Closed for Constitution Day",
-        "行憲紀念日休館"
+        "行憲紀念日休館",
+        "Closed for Constitution Day"
       ],
       "fetch_error": false,
       "name": "陽明校區",
