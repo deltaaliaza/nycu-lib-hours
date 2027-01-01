@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T05:46:45+08:00",
+  "updated_at": "2027-01-01T10:33:27+08:00",
   "campuses": {
     "jd": {
       "closed": true,
       "hours": null,
-      "note": "元旦休館",
+      "note": "Closed for New Year's Day",
       "events": [
-        "元旦休館",
-        "Closed for New Year's Day"
+        "Closed for New Year's Day",
+        "元旦休館"
       ],
       "fetch_error": false,
       "name": "交大校區",
@@ -17,10 +17,10 @@
     "ym": {
       "closed": true,
       "hours": null,
-      "note": "Closed for New Year's Day",
+      "note": "元旦休館",
       "events": [
-        "Closed for New Year's Day",
-        "元旦休館"
+        "元旦休館",
+        "Closed for New Year's Day"
       ],
       "fetch_error": false,
       "name": "陽明校區",
